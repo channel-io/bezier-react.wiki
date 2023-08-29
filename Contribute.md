@@ -134,22 +134,24 @@ Add a new pink variant to the Button component.
 
 ### 테스트
 
-명확한 테스트 작성법은 아직 없습니다. 아래 이슈들을 통해 계속해서 테스트 컨벤션을 논의할 예정입니다.
-
-- [Unify the way writing story (#1331)](https://github.com/channel-io/bezier-react/issues/1331)
-- [Unify the way writing unit tests (#1330)](https://github.com/channel-io/bezier-react/issues/1330)
-
-경험으로 알게 된 몇 가지 교훈은 있었습니다. 필수적이진 않지만, 다음과 같은 점들을 고려해서 테스트를 작성해 주시면 더 좋은 테스트를 작성할 수 있을 거로 생각합니다.
+명확한 테스트 작성법은 아직 없습니다. 다만 경험으로 알게 된 몇 가지 교훈은 있습니다. 필수적이진 않지만, 다음과 같은 점들을 고려해서 테스트를 작성해 주시면 더 좋은 테스트를 작성할 수 있을 거로 생각합니다.
 
 #### 단위 테스트
 
 - 단위 테스트로는 컴포넌트의 스타일을 테스트하지 않기를 권장합니다. 되도록 컴포넌트의 동작에 대한 테스트를 작성해 주세요.
-- 스냅숏 테스트는 대체로 무의미했습니다.
+- 스냅숏 테스트는 테스트 커버리지를 올리는 것 외에 대체로 무의미했습니다.
 - 테스트 케이스를 가능한 한 작은 단위로 분리하고, 중복이 있더라도 의도를 명확하게 표현해 주세요.
 
 #### 스토리북
 
 컴포넌트의 동작을 가장 명확하게 보여줄 수 있도록, 속성이 아무것도 지정돼 있지 않은 기본적인 컴포넌트의 스토리는 꼭 존재해야 합니다.
+
+#### 참고 링크
+
+아래 이슈들을 통해 계속해서 테스트 컨벤션을 논의할 예정입니다.
+
+- [Unify the way writing story (#1331)](https://github.com/channel-io/bezier-react/issues/1331)
+- [Unify the way writing unit tests (#1330)](https://github.com/channel-io/bezier-react/issues/1330)
 
 ### 코드 스타일
 
