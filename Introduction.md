@@ -4,7 +4,7 @@
 
 해당 레포지토리는 Bezier React 라이브러리 패키지를 포함하는 모노레포로서 Bezier React 외에도 제품 팀의 생산성을 높이기 위한 다른 패키지도 함께 제공하고 있습니다.
 
-각 패키지의 사용법 등 자세한 내용은 해당 패키지의 `README.md` 를 참고해주세요.
+각 패키지의 사용법 등 자세한 내용은 해당 패키지의 `README.md` 를 참고해 주세요.
 
 ## [Bezier React](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-react)
 
@@ -14,13 +14,13 @@
 
 ### 참고 링크
 
-- [Storybook - `main`](main--62bead1508281287d3c94d25.chromatic.com)
+- [Storybook - `main`](https://main--62bead1508281287d3c94d25.chromatic.com)
 
 ## [Bezier Icons](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-icons)
 
 베지어에서 사용되는 아이콘을 제공하는 라이브러리입니다. 기본적으로 React 컴포넌트 형태의 아이콘을 제공하며, 필요하다면 svg 에셋을 그대로 사용할 수도 있습니다.
 
-디자이너가 [Bezier Figma Plugin](#bezier-figma-plugin)을 통해 레포지토리에 변경사항 PR을 생성하고, 개발자는 변경사항을 확인하여 반영하는 방식으로 업데이트가 이루어집니다.
+디자이너가 [Bezier Figma Plugin](#bezier-figma-plugin)을 통해 레포지토리에 변경 사항 PR을 생성하고, 개발자는 변경 사항을 확인하여 반영하는 방식으로 업데이트가 이루어집니다.
 
 추후 모바일 팀도 함께 사용하여, 베지어 아이콘의 단일 진실 공급원이 되기를 목표로 하고 있습니다.
 
@@ -33,7 +33,7 @@
 
 제품 팀 전체의 생산성을 높이기 위한 피그마 플러그인입니다. 디자이너가 베지어를 쉽게 구축하고 활용할 수 있도록 하며, 디자이너와 개발자 사이를 이어 불필요한 리소스를 낭비하지 않도록 돕는 것을 목표로 합니다.
 
-현재는 피그마에서 아이콘을 자동으로 연동하는 기능이 구현되어 있습니다. 아이콘 연동 기능 개선 외 다른 기능들도 추가될 예정입니다. 자세한 내용은 [관련 이슈](https://github.com/channel-io/bezier-react/issues?q=is%3Aissue+is%3Aopen+label%3Abezier-figma-plugin)를 참고해주세요. 직접 기여도 얼마든지 가능하니, 적극적인 기여를 기대합니다!
+현재는 피그마에서 아이콘을 자동으로 연동하는 기능이 구현되어 있습니다. 아이콘 연동 기능 개선 외 다른 기능들도 추가될 예정입니다. 자세한 내용은 [관련 이슈](https://github.com/channel-io/bezier-react/issues?q=is%3Aissue+is%3Aopen+label%3Abezier-figma-plugin)를 참고해 주세요. 직접 기여도 얼마든지 가능하니, 적극적인 기여를 기대합니다!
 
 ### 참고 링크
 
@@ -42,9 +42,9 @@
 
 ## [Bezier Codemod](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-codemod)
 
-Bezier React의 호환되지 않는 대규모 변경 사항을 거대한 코드베이스에 쉽게 적용하기 위한 라이브러리입니다. 자동 마이그레이션 코드를 제공하며 `npx` 명령어를 통해 실행할 수 있습니다.
+Bezier React의 호환되지 않는 대규모 변경 사항을 거대한 코드 베이스에 쉽게 적용하기 위한 라이브러리입니다. 자동 마이그레이션 코드를 제공하며 `npx` 명령어를 통해 실행할 수 있습니다.
 
-Bezier React에 변경 사항을 추가해주시는 분께서 책임감을 가지고 자동 마이그레이션 코드를 함께 작성해주시기를 기대합니다.
+Bezier React에 변경 사항을 추가해 주시는 분께서 책임감을 가지고 자동 마이그레이션 코드를 함께 작성해 주시기를 기대합니다.
 
 ### 참고 링크
 

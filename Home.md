@@ -6,10 +6,9 @@ Bezier React 위키에 오신 것을 환영합니다!
 
 ## 목차
 
-1. [소개](./Introduction.md)
-2. [기여하기](./Contribute.md)
-3. [설계 원칙](./Design%20principles.md)
-4. [코드 스타일](./Code%20style.md)
-5. [테스트 가이드](./Testing.md)
-6. [릴리즈 가이드](./Release.md)
-7. [지원 중지 가이드](./Deprecation.md)
+1. [소개](https://github.com/channel-io/bezier-react/wiki/Introduction.md)
+2. [기여하기](https://github.com/channel-io/bezier-react/wiki/Contribute.md)
+3. [설계 원칙](https://github.com/channel-io/bezier-react/wiki/Design%20principles.md)
+4. [코드 스타일](https://github.com/channel-io/bezier-react/wiki/Code%20style.md)
+5. [릴리즈 가이드](https://github.com/channel-io/bezier-react/wiki/Release.md)
+6. [지원 중지 가이드](https://github.com/channel-io/bezier-react/wiki/Deprecation.md)
