@@ -35,10 +35,30 @@
 
 현재는 피그마에서 아이콘을 자동으로 연동하는 기능이 구현되어 있습니다. 아이콘 연동 기능 개선 외 다른 기능들도 추가될 예정입니다. 자세한 내용은 [관련 이슈](https://github.com/channel-io/bezier-react/issues?q=is%3Aissue+is%3Aopen+label%3Abezier-figma-plugin)를 참고해 주세요. 직접 기여도 얼마든지 가능하니, 적극적인 기여를 기대합니다!
 
+**기여하는 방법**
+
+개발하기에 앞서 [How Plugins Run?](https://www.figma.com/plugin-docs/how-plugins-run/)와 [Quickstart Guide](https://www.figma.com/plugin-docs/plugin-quickstart-guide/)를 읽어보는 걸 추천합니다.
+로컬로 개발하면서 플러그인을 동작시키려면 피그마 데스크탑앱에서 우클릭해서 보여지는 아래 이미지처럼 `bezier-figma-plugin` 패키지 아래에 있는 `manifest.json`을 로드합니다. 변경된 코드가 적용되는 것을 바로 확인하기 위해, 아래 이미지에서 `Hot reload plugin` 옵션을 체크합니다. 단, 코드를 변경하고 나서 `index.html` 에서 한 번 저장을 해줘야 제대로 리로딩이 됩니다. 
+
+<img width="642" alt="image" src="https://github.com/channel-io/bezier-react/assets/28595102/a7ac09ad-96de-479f-a58b-94042d33bb0b">
+
+**배포하는 방법**
+
+채널팀 내부용으로 사용하기 위한 플러그인을 배포하기 위해 디자이너에게 피그마 에디터 권한을 요청해야 합니다. 권한을 부여받았다면, 빌드된 피그마 플러그인의 `manifest.json` 을 로드해서 플러그인을 실행시킨 뒤 아래 이미지처럼 `publish` 버튼을 눌러서 배포를 진행하면 됩니다. 
+
+<img width="321" alt="image" src="https://github.com/channel-io/bezier-react/assets/28595102/cca3d56c-203b-4e67-ad65-ba23a91ed646">
+
+
+**작업해볼만한 것들**
+
+- [피그마 Codegen](https://github.com/channel-io/bezier-react/issues/1462)
+- [피그마 Variable 연동](https://github.com/channel-io/bezier-react/issues/1461)
+
 ### 참고 링크
 
 - [채널톡 기술 블로그 - 피그마 플러그인으로 아이콘 업데이트 자동화하기](https://channel.io/ko/blog/figma-icon-plugin)
 - [Implement the figma plugin for Bezier (#842)](https://github.com/channel-io/bezier-react/pull/842)
+- [Enhance bezier-figma-plugin by using github action (#1596)](https://github.com/channel-io/bezier-react/pull/1596)
 
 ## [Bezier Codemod](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-codemod)
 
