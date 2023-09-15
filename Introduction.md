@@ -20,6 +20,8 @@
 
 베지어에서 사용되는 아이콘을 제공하는 라이브러리입니다. 기본적으로 React 컴포넌트 형태의 아이콘을 제공하며, 필요하다면 svg 에셋을 그대로 사용할 수도 있습니다.
 
+### 업데이트 과정
+
 디자이너가 [Bezier Figma Plugin](#bezier-figma-plugin)을 통해 레포지토리에 변경 사항을 담은 PR을 생성하고, 개발자는 변경 사항을 확인하여 반영하는 방식으로 업데이트가 이루어집니다. 아이콘이 업데이트되는 과정을 요약하면 아래와 같습니다. 자세한 구현 방법은 [Bezier Figma Plugin](#bezier-figma-plugin)을 참고해주세요.
 
 1. 디자이너가 피그마에서 아이콘 세트를 선택 후 PR 생성 버튼 클릭
@@ -43,21 +45,21 @@
 
 현재는 피그마에서 아이콘을 자동으로 연동하는 기능이 구현되어 있습니다. 아이콘 연동 기능 개선 외 다른 기능들도 추가될 예정입니다. 자세한 내용은 [관련 이슈](https://github.com/channel-io/bezier-react/issues?q=is%3Aissue+is%3Aopen+label%3Abezier-figma-plugin)를 참고해 주세요. 직접 기여도 얼마든지 가능하니, 적극적인 기여를 기대합니다!
 
-**기여하는 방법**
+### 기여하는 방법 
 
 개발하기에 앞서 [How Plugins Run?](https://www.figma.com/plugin-docs/how-plugins-run/)와 [Quickstart Guide](https://www.figma.com/plugin-docs/plugin-quickstart-guide/)를 읽어보는 걸 추천합니다.
 로컬로 개발하면서 플러그인을 동작시키려면 피그마 데스크탑앱에서 우클릭해서 보여지는 아래 이미지처럼 `bezier-figma-plugin` 패키지 아래에 있는 `manifest.json`을 로드합니다. 변경된 코드가 적용되는 것을 바로 확인하기 위해, 아래 이미지에서 `Hot reload plugin` 옵션을 체크합니다. 단, 코드를 변경하고 나서 `index.html` 에서 한 번 저장을 해줘야 제대로 리로딩이 됩니다. 
 
 <img width="642" alt="image" src="https://github.com/channel-io/bezier-react/assets/28595102/a7ac09ad-96de-479f-a58b-94042d33bb0b">
 
-**배포하는 방법**
+### 배포하는 방법
 
 채널팀 내부용으로 사용하기 위한 플러그인을 배포하기 위해 디자이너에게 피그마 에디터 권한을, 플러그인 개발자에게 플러그인 배포 권한을 요청해야 합니다. 권한을 부여받았다면, 빌드된 피그마 플러그인의 `manifest.json` 을 로드해서 플러그인을 실행시킨 뒤 아래 이미지처럼 `publish` 버튼을 눌러서 배포를 진행하면 됩니다. 
 
 <img width="321" alt="image" src="https://github.com/channel-io/bezier-react/assets/28595102/cca3d56c-203b-4e67-ad65-ba23a91ed646">
 
 
-**작업해볼만한 것들**
+### 작업해볼만한 것들
 
 - [피그마 Codegen](https://github.com/channel-io/bezier-react/issues/1462)
 - [피그마 Variable 연동](https://github.com/channel-io/bezier-react/issues/1461)
