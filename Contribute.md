@@ -54,7 +54,10 @@
 
 우리는 먼저 지원 중지 처리를 하고, **다음 주 버전에서 실제 변경 사항을 적용**하는 방식을 사용하고 있습니다. 호환되지 않는 변경 사항을 처리하고, 지원 중지하는 과정에 대한 자세한 가이드는 [지원 중지 가이드라인](Deprecation)을 참고해 주세요.
 
-예외적으로, `bezier-react`의 [`alpha-components`](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-react/src/alpha-components) 디렉토리는 안정화 단계가 아닌 컴포넌트들을 관리하기 위한 디렉토리이기 때문에 이 하위에서 호환되지 않는 변경이 발생하더라도 주 버전을 올리지 않고 수(패치) 버전을 올립니다. 이후에 `bezier-react`의 주 버전을 올리게 될 때 `alpha-components`에 있는 컴포넌트들을 안정화하면서 `components` 하위로 이동시킬 수 있습니다. 
+
+### 실험적인 코드
+
+안정화 단계가 아닌 컴포넌트들에 대해서는 호환되지 않는 변경 규칙을 적용하지 않습니다. 즉, 실험적인 컴포넌트에 호환되지 않는 변경이 일어나더라도 주 버전을 올리는 것이 아닌 수(패치) 버전을 올리는 것을 원칙으로 합니다. 이 컴포넌트들은 [`alpha-components`](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-react/src/alpha-components) 디렉토리 아래에 있으며, 사용할 때는 `@channel.io/bezier-react/alpha`에서 가져올 수 있습니다. `bezier-react`의 주 버전을 올리게 될 때 `alpha-components`에 있는 컴포넌트들의 일부를 안정화하면서 `components` 하위로 이동시킬 수 있습니다. 
 
 ## 브랜치 전략
 
