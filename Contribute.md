@@ -114,7 +114,7 @@ PR이 생성되면 1. **프로젝트 메인테이너**와 2. **해당 변경 사
 
 ## 커밋 메시지 컨벤션
 
-[AngularJS의 커밋 메시지 컨벤션](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#type)을 따릅니다. 커밋 메시지의 타입은 다음과 같이 분류됩니다.
+[AngularJS의 커밋 메시지 컨벤션](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#type)을 따라서 영문으로 작성합니다. 커밋 메시지의 타입은 다음과 같이 분류됩니다.
 
 - `feat` : 새로운 기능
 - `fix` : 버그 수정
