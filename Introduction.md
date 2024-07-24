@@ -41,9 +41,9 @@
 
 ## [Bezier Figma Plugin](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-figma-plugin)
 
-제품 팀 전체의 생산성을 높이기 위한 피그마 플러그인입니다. 디자이너가 베지어를 쉽게 구축하고 활용할 수 있도록 하며, 디자이너와 개발자 사이를 이어 불필요한 리소스를 낭비하지 않도록 돕는 것을 목표로 합니다.
+제품 팀 전체의 생산성을 높이기 위한 피그마 플러그인입니다. 디자이너가 베지어를 쉽게 구축하고 활용할 수 있도록 하며, 디자이너와 개발자 사이를 이어 불필요한 리소스를 낭비하지 않도록 돕는 것을 목표로 합니다. 
 
-현재는 피그마에서 아이콘을 자동으로 연동하는 기능이 구현되어 있습니다. 아이콘 연동 기능 개선 외 다른 기능들도 추가될 예정입니다. 자세한 내용은 [관련 이슈](https://github.com/channel-io/bezier-react/issues?q=is%3Aissue+is%3Aopen+label%3Abezier-figma-plugin)를 참고해 주세요. 직접 기여도 얼마든지 가능하니, 적극적인 기여를 기대합니다!
+현재는 피그마에서 아이콘을 자동으로 연동하는 기능이 구현되어 있습니다. 디자이너가 피그마 플러그인을 작동시키면 아이콘 에셋을 업데이트하는 PR이 생성됩니다. 이전에는 bezier-react 레포에 직접 만들어졌으나, 현재는 bezier-asset 레포지토리에(private) PR이 올라가고, 이 PR이 머지되고 이후에 개발 브랜치가 마스터 브랜치에 머지되면 bezier-react에 PR이 올라가게 됩니다. 아이콘 연동 기능 개선 외 다른 기능들도 추가될 예정입니다. 자세한 내용은 [관련 이슈](https://github.com/channel-io/bezier-react/issues?q=is%3Aissue+is%3Aopen+label%3Abezier-figma-plugin)를 참고해 주세요. 직접 기여도 얼마든지 가능하니, 적극적인 기여를 기대합니다!
 
 ### 기여하는 방법 
 
