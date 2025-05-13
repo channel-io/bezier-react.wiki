@@ -6,7 +6,7 @@
 
 각 패키지의 사용법 등 자세한 내용은 해당 패키지의 `README.md` 를 참고해 주세요.
 
-## [Bezier React](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-react)
+## [bezier-react](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-react)
 
 채널코퍼레이션의 디자인 시스템, 베지어를 React로 구현한 오픈 소스 라이브러리입니다. 적절한 설계를 통해 디자인과 코드 사이의 간극을 최소화하고, 베지어의 핵심 가치를 사용자에게 일관되게 전달하는 것을 목표로 합니다.
 
@@ -16,13 +16,13 @@
 
 - [Storybook - `main`](https://main--62bead1508281287d3c94d25.chromatic.com)
 
-## [Bezier Icons](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-icons)
+## [bezier-icons](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-icons)
 
 베지어에서 사용되는 아이콘을 제공하는 라이브러리입니다. 기본적으로 React 컴포넌트 형태의 아이콘을 제공하며, 필요하다면 svg 에셋을 그대로 사용할 수도 있습니다.
 
 ### 업데이트 과정
 
-디자이너가 [Bezier Figma Plugin](#bezier-figma-plugin)을 통해 레포지토리에 변경 사항을 담은 PR을 생성하고, 개발자는 변경 사항을 확인하여 반영하는 방식으로 업데이트가 이루어집니다. 아이콘이 업데이트되는 과정을 요약하면 아래와 같습니다. 자세한 구현 방법은 [Bezier Figma Plugin](#bezier-figma-plugin)을 참고해주세요.
+디자이너가 [bezier-figma-plugin](#bezier-figma-plugin)을 통해 레포지토리에 변경 사항을 담은 PR을 생성하고, 개발자는 변경 사항을 확인하여 반영하는 방식으로 업데이트가 이루어집니다. 아이콘이 업데이트되는 과정을 요약하면 아래와 같습니다. 자세한 구현 방법은 [bezier-figma-plugin](#bezier-figma-plugin)을 참고해주세요.
 
 1. 디자이너가 피그마에서 아이콘 세트를 선택 후 PR 생성 버튼 클릭
 2. 아이콘 세트로부터 아이콘 이름과 아이콘의 svg 문자열을 키 밸류로 하는 json 객체 생성
@@ -39,7 +39,7 @@
 - [Create bezier-icon package (#993)](https://github.com/channel-io/bezier-react/issues/993)
 - [@channel.io/bezier-icons npm package (#1366)](https://github.com/channel-io/bezier-react/pull/1366)
 
-## [Bezier Figma Plugin](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-figma-plugin)
+## [bezier-figma-plugin](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-figma-plugin)
 
 제품 팀 전체의 생산성을 높이기 위한 피그마 플러그인입니다. 디자이너가 베지어를 쉽게 구축하고 활용할 수 있도록 하며, 디자이너와 개발자 사이를 이어 불필요한 리소스를 낭비하지 않도록 돕는 것을 목표로 합니다. 
 
@@ -70,13 +70,27 @@
 - [Implement the figma plugin for Bezier (#842)](https://github.com/channel-io/bezier-react/pull/842)
 - [Enhance bezier-figma-plugin by using github action (#1596)](https://github.com/channel-io/bezier-react/pull/1596)
 
-## [Bezier Codemod](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-codemod)
+## [bezier-codemod](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-codemod)
 
-Bezier React의 호환되지 않는 대규모 변경 사항을 거대한 코드 베이스에 쉽게 적용하기 위한 라이브러리입니다. 자동 마이그레이션 코드를 제공하며 `npx` 명령어를 통해 실행할 수 있습니다.
+`bezier-react`의 호환되지 않는 대규모 변경 사항을 거대한 코드 베이스에 쉽게 적용하기 위한 라이브러리입니다. 자동 마이그레이션 코드를 제공하며 `npx` 명령어를 통해 실행할 수 있습니다.
 
-Bezier React에 변경 사항을 추가해 주시는 분께서 책임감을 가지고 자동 마이그레이션 코드를 함께 작성해 주시기를 기대합니다.
+`bezier-react`에 변경 사항을 추가해 주시는 분께서 책임감을 가지고 자동 마이그레이션 코드를 함께 작성해 주시기를 기대합니다.
 
 ### 참고 링크
 
 - [@channel.io/bezier-codemod npm package (#1382)](https://github.com/channel-io/bezier-react/pull/1382)
 - [add iconName to BezierSource migration to codemod (#1418)](https://github.com/channel-io/bezier-react/pull/1418)
+- [채널톡 기술 블로그 - 대규모 코드 마이그레이션 자동화하기](https://channel.io/ko/blog/articles/ce7b913f)
+
+## [bezier-vscode](https://github.com/channel-io/bezier-react/tree/main/packages/bezier-vscode)
+
+`bezier-tokens`에서 선언하고 있는 디자인 토큰들을 사용하기 쉽게 하기 위한 VS Code extension 입니다. Typescript 나 scss 코드에서 적절히 디자인 토큰의 자동완성을 지원해줍니다. 
+
+### 기여하는 방법 
+
+개발 모드에서 실행하기 위한 entry point는 `packages/bezier-vscode/dist/client.js` 입니다. bezier-vscode 패키지 안에서 `yarn build`를 실행하여 해당 파일을 만들어주세요. 그 후 Run > StartDebugging 을 실행하면 개발모드의 VS Code 가 열립니다. 아쉽게도 HMR 은 지원하지 못하고 있습니다. 
+
+### 배포하는 방법
+
+`bezier-react` 패키지와 마찬가지로 changesets 을 생성하고 만들어진 PR을 머지하면 `vsce publish`가 실행되어 자동으로 퍼블리시가 됩니다. 토큰 갱신이 필요할 경우에는 메인테이너에게 문의해주세요. 
+
