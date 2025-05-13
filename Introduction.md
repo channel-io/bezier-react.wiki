@@ -86,7 +86,7 @@
 
 ### 기여하는 방법 
 
-개발 모드에서 실행하기 위한 entry point는 `packages/bezier-vscode/dist/client.js` 입니다. bezier-vscode 패키지 안에서 `yarn build`를 실행하여 해당 파일을 만들어주세요. 그 후 Run > StartDebugging 을 실행하면 개발모드의 VS Code 가 열립니다. 아쉽게도 HMR 은 지원하지 못하고 있습니다. 
+개발 모드에서 실행하기 위한 entry point는 `packages/bezier-vscode/dist/client.js` 입니다. `bezier-vscode` 패키지 안에서 `yarn build`를 실행하여 해당 파일을 만들어주세요. 그 후 Run > StartDebugging 을 실행하면 개발모드의 VS Code 가 열립니다. 아쉽게도 HMR 은 지원하지 못하고 있습니다. 
 
 ### 배포하는 방법
 
